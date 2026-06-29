@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+*.log
+.env
+.DS_Store
+.idea
+.vscode
+.next
+.next/
+next-env.d.ts
+.next/cache
+.next/out
+.next-app
+.next-app/
+tsconfig.tsbuildinfo
